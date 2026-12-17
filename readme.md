@@ -20,3 +20,6 @@
 ## Запуск
 dotnet run
 "@ | Set-Content -Path readme.md -Encoding UTF8
+
+## Ветка разработки
+Новые изменения проекта добавляются в ветку dev.
